@@ -29,3 +29,20 @@ desktop.ini
 # Video files (too large for GitHub)
 *.mp4
 *.webm
+
+# Documents & root screenshots (not needed for repo)
+*.docx
+/Dashboard.png
+/Explore.png
+/Predict.png
+/clusters.png
+/modelspic.png
+
+# Environment, caches & logs
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
