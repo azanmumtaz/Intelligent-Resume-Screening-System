@@ -1,0 +1,82 @@
+{
+  "regression": {
+    "Simple Linear Regression": {
+      "RMSE": 7.5917,
+      "MAE": 5.9946,
+      "R2": 0.2001
+    },
+    "Multiple Linear Regression": {
+      "RMSE": 3.6275,
+      "MAE": 2.9217,
+      "R2": 0.8174
+    },
+    "Polynomial Regression": {
+      "RMSE": 3.6244,
+      "MAE": 2.9166,
+      "R2": 0.8177
+    },
+    "KNN Regressor": {
+      "RMSE": 4.3654,
+      "MAE": 3.514,
+      "R2": 0.7355
+    }
+  },
+  "classification": {
+    "LDA": {
+      "Accuracy": 0.765,
+      "Precision": 0.7574,
+      "Recall": 0.6907,
+      "F1-Score": 0.7226
+    },
+    "KNN Classifier": {
+      "Accuracy": 0.693,
+      "Precision": 0.6726,
+      "Recall": 0.5982,
+      "F1-Score": 0.6332
+    }
+  },
+  "classification_confusion_matrices": {
+    "LDA": [
+      [
+        459,
+        98
+      ],
+      [
+        137,
+        306
+      ]
+    ],
+    "KNN Classifier": [
+      [
+        428,
+        129
+      ],
+      [
+        178,
+        265
+      ]
+    ]
+  },
+  "feature_columns": [
+    "experience_years",
+    "cgpa",
+    "internships",
+    "projects",
+    "certifications",
+    "skills_score",
+    "soft_skills_score"
+  ],
+  "score_weights": {
+    "experience_years": 0.2,
+    "cgpa": 0.15,
+    "internships": 0.1,
+    "projects": 0.15,
+    "certifications": 0.1,
+    "skills_score": 0.2,
+    "soft_skills_score": 0.1
+  },
+  "dataset_shape": [
+    5000,
+    19
+  ]
+}
